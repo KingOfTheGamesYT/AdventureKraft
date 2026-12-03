@@ -1,24 +1,11 @@
 package com.dev.adventurekraft;
 
 import cpw.mods.fml.common.Mod;
-import cpw.mods.fml.common.Mod.EventHandler;
-import cpw.mods.fml.common.event.FMLPreInitializationEvent;
-import net.minecraftforge.client.event.RenderPlayerEvent;
-import net.minecraftforge.event.ForgeSubscribe;
 
-@Mod(modid = "dangerzone", name = "AdventureKraft", version = "@VERSION@", useMetadata = true)
+@Mod(modid = AdventureKraft.MODID, useMetadata = true)
 public class AdventureKraft {
+	public static final String MODID = "dangerzone";
 
-
-	@EventHandler
-	public void onPreInit(FMLPreInitializationEvent e) {
-	}
-
-
-	@ForgeSubscribe
-	public void onRenderPlayerPost(RenderPlayerEvent.Specials.Post e) {
-
-	}
-
+	@Mod.Instance
+	public static AdventureKraft INSTANCE;
 }
-
