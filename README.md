@@ -35,5 +35,5 @@ our License All Rights Reserved so pls follow the following terms:
 
 - You may not repost this mod on other mod hosting sites. If you wish to have this mod on a mod hosting site let me know
 
-- If something unfortunate were to happen to me (death, unable to code or other issues like that) then this project will go public domain so that the community can continue it
+- If something unfortunate were to happen to me (death, unable to code or other issues like that) then this project will go under the GNU so that the community can continue it, unless I have before hand appointed a new lead dev
 
