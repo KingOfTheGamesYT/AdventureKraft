@@ -4,7 +4,7 @@ package com.devmaster.dangerzone.misc;
 //import com.devmaster.dangerzone.util.RegistryHandler;
 //import com.devmaster.dangerzone.world.gen.ArmoredMobSpawnEvents;
 
-import net.minecraftforge.common.MinecraftForge;
+import com.devmaster.dangerzone.util.RegistryHandler;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
@@ -27,9 +27,10 @@ public class DangerZone {
     public DangerZone() {
     //    BaseConfig.register();
         IEventBus modEventBus = FMLJavaModLoadingContext.get().getModEventBus();
-       // RegistryHandler.init(modEventBus);
+        RegistryHandler.init();
         modEventBus.addListener(this::onCommonSetup);
      //   MinecraftForge.EVENT_BUS.register(ArmoredMobSpawnEvents.class);
+        new HitCostEvent();
     }
 
     private void onCommonSetup(FMLCommonSetupEvent event) {
